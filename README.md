@@ -11,6 +11,7 @@
 | [0169-majority-element](https://github.com/Rohit1977/Java_Dsa/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Rohit1977/Java_Dsa/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Rohit1977/Java_Dsa/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/Rohit1977/Java_Dsa/tree/main/0704-binary-search/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Rohit1977/Java_Dsa/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/Rohit1977/Java_Dsa/tree/master/1929-concatenation-of-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Rohit1977/Java_Dsa/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -98,6 +99,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/Rohit1977/Java_Dsa/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/Rohit1977/Java_Dsa/tree/main/0704-binary-search/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
