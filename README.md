@@ -75,6 +75,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/Rohit1977/Java_Dsa/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/Rohit1977/Java_Dsa/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/Rohit1977/Java_Dsa/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Rohit1977/Java_Dsa/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Rohit1977/Java_Dsa/tree/master/0231-power-of-two) |
@@ -89,6 +90,7 @@
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0050-powx-n](https://github.com/Rohit1977/Java_Dsa/tree/main/0050-powx-n/) | Medium |
 | [0231-power-of-two](https://github.com/Rohit1977/Java_Dsa/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Rohit1977/Java_Dsa/tree/main/0509-fibonacci-number/) | Easy |
 ## Matrix
