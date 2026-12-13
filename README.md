@@ -58,6 +58,7 @@
 | [0520-detect-capital](https://github.com/Rohit1977/Java_Dsa/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Rohit1977/Java_Dsa/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0796-rotate-string](https://github.com/Rohit1977/Java_Dsa/tree/master/0796-rotate-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Rohit1977/Java_Dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Rohit1977/Java_Dsa/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## String Matching
 | Problem Name | Difficulty |
@@ -106,4 +107,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/Rohit1977/Java_Dsa/tree/main/0509-fibonacci-number/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Rohit1977/Java_Dsa/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 <!---LeetCode Topics End-->
